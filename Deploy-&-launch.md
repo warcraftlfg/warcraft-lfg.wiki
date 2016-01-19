@@ -26,3 +26,5 @@ The server.js command can take param to launch only one process
 - -au : AuctionUpdateProcess will check auction houses to find new people and put it to update
 - -adu : AdUpdateProcess will set to update current lfg guilds & characters
 - -gpu : GuildProgressUpdateProcess will compute progress and put it in guild document
+
+Then go to : `https://localhost:3000/`
