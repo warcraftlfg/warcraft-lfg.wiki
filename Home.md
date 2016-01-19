@@ -6,7 +6,7 @@ Welcome to the warcraft-lfg wiki!
 - [[Deploy & launch|Deploy-&-launch]]
 
 ## Other stuff 
-- REST API (incomming doc)
+- REST API (incoming doc)
 - [[Mongo optimisation|Mongo-optimisation]]
 - [[Battle.NET API Integration|Battle.NET-API-Integration]]
 - [[Production Architecture|Production-Architecture]]
