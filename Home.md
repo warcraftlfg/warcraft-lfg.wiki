@@ -2,7 +2,7 @@ Welcome to the warcraft-lfg wiki!
 
 ## Getting started 
 - [[Installation|installation]]
-- Configuration
+- [[Configuration]]
 
 ## Other stuff 
 - REST API
