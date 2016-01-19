@@ -24,34 +24,45 @@ Make a copy of the default configuration file
 
 ## Change configuration 
 Edit the new config file and change following parameters if you need 
+
 ### server 
 - port : the application listening port (default 3000) 
 - https.key : the private key path
 - https.cert : the certificate path 
+
 ### session 
 - secret : A random phrase for cookie generation 
+
 ### database 
 - mongo : the mongodb connection url <https://docs.mongodb.org/manual/reference/connection-string/>
 - redis : the redis connection url <http://www.iana.org/assignments/uri-schemes/prov/redis>
+
 ### logger 
 - folder : path of the logs folder
 - level : minimal level to log 
+
 ### oauth 
 See the dedicated wiki page [[Battle.NET-API-Integration]]
 - bnet.clientID : The bnet client ID 
 - bnet.clientSecret : the bnet client secret
 - bnet.callbackURL : the bnet callback url 
+
 ### warcraftLogs
 - api_key : the api key from warcraftLogs (see your account on <http://www.warcraftlogs.com>)
+
 ### bnetRegions 
 The bnet region to scan 
+
 ### priorities 
 The update priorities to parse 
+
 ### progress 
 - raids : The list of raids to parse (see raid below)
+
 #### raid 
 - name : The current raid name to parse 
 - bosses : The list of boss to parse (see boss below) 
+
 #### boss 
 - name : The boss name 
 
