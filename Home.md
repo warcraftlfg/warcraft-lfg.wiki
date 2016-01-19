@@ -1,7 +1,11 @@
 Welcome to the warcraft-lfg wiki!  
 
+## Getting started 
 - [[Installation|installation]]
 - Configuration
+
+## Other stuff 
 - REST API
 - [[Mongo optimisation|Mongo-optimisation]]
+- [[Battle.NET-API-Integration]]
 
