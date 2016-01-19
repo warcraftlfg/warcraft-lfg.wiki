@@ -10,5 +10,5 @@
 - mongodb (<https://www.mongodb.org>)
 - redis (<http://redis.io>)
 
-# Download nodejs & bower dependencies
+# Download dependencies
 Simply run `npm install` to download all dependencies
