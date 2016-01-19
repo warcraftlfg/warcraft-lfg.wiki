@@ -48,7 +48,7 @@ See the dedicated wiki page [[Battle.NET-API-Integration]]
 - bnet.callbackURL : the bnet callback url 
 
 ### warcraftLogs
-- api_key : the api key from warcraftLogs (see your account on <http://www.warcraftlogs.com>)
+- api_key : You will need to setup a WarcraftLogs API key, which can be done from their [Settings page](https://www.warcraftlogs.com/accounts/changeuser) near the bottom
 
 ### bnetRegions 
 The bnet region to scan 
