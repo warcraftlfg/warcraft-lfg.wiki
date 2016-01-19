@@ -66,16 +66,8 @@ NODE_ENV=wowprogressupdate forever start -w --watchDirectory=server -a -l /dev/n
 # Auction Update
 NODE_ENV=auctionupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -au
 
-# Ad Update
-NODE_ENV=adupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -adu
-
 # Guild Progress Update
 NODE_ENV=guildprogressupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -gpu
-
-# Realm Update
-NODE_ENV=realmupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ru
-
-# Cleaner
-NODE_ENV=cleaner forever start -w --watchDirectory=server -a -l /dev/null server/server.js -clean
-
 ```
+
+And I run non persistant process (AdUpdateProcess, CleanerProcess, RealmUpdateProcess) with crontab.
