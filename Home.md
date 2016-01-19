@@ -1,6 +1,6 @@
 Welcome to the warcraft-lfg wiki!  
 
-- Installation 
+- <Installation> 
 - Configuration
 - REST API
 
