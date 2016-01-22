@@ -10,9 +10,9 @@ This command will uglify, minified and create a version of all file before copy 
 
 ## Launch 
 ### Launch all processes
-For test purpose you can launch server.js and everything will be functionnal:  
+For test purpose you can launch server.js and everything will be functionnal:    
 `node server/server.js -port 3000` (it will create developpement.log  log file).  
-If you can specify a log name file with NODE_ENV : 
+If you can specify a log name file with NODE_ENV :  
 `NODE_ENV=mycustomconfig server/server.js -port 3000` (it will create mycustomconfig.log log file).
 
 ### Launch custom process 
