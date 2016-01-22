@@ -20,15 +20,14 @@ Copyserver.key & server.crt in [installation_path]/server/app/config/sslcert/
 
 ## Prepare your configuration file 
 Make a copy of the default configuration file
-`cp [installation_path]/server/app/config/config.default.json cp [installation_path]/server/app/config/config.dev.json` 
+`cp [installation_path]/server/app/config/config.default.json cp [installation_path]/server/app/config/config.json` 
 
 ## Change configuration 
 Edit the new config file and change following parameters if you need 
 
 ### server 
-- port : the application listening port (default 3000) 
 - https.key : the private key path
-- https.cert : the certificate path 
+- https.cert : the certificate path  
 
 ### session 
 - secret : A random phrase for cookie generation 
