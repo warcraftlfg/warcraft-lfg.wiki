@@ -25,13 +25,13 @@ For test purpose you can launch `server.js` and everything will be functional:
 node server/server.js -port 3000
 ```
 
-This will use `config.development.json` and create a `development.log` file. To use a different config and log file, override the `NODE_ENV` environment variable:
+This will create a `development.log` file. To use a different log file, override the `NODE_ENV` environment variable:
 
 ```
 NODE_ENV=mycustomconfig server/server.js -port 3000
 ```
 
-This would look for `config.mycustomconfig.json` and create `mycustomconfig.log`.
+This will create `mycustomconfig.log`.
 
 #### Launch custom process
 
