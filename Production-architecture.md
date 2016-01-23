@@ -3,7 +3,7 @@ For production usage I use a lot of processes and a reverse proxy (ngnix) in fro
 
 ## Process Count : 
 - 8 WebserverProcess (one for each CPU)
-- 12 CharacterUpdateProcess (if you add more maybe you reach bnet api limit)
+- 12 CharacterUpdateProcess (adding more may cause you to reach the BNET API request limit)
 - 1 GuildUpdateProcess 
 - 1 AuctionUpdateProcess
 - 1 WowProgressUpdateProcess
