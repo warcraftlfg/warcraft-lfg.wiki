@@ -7,7 +7,7 @@ Welcome to the warcraft-lfg wiki!
 
 ## Other stuff 
 - REST API (incoming doc)
-- [[Mongo optimisation|Mongo-optimisation]]
+- [[Mongo optimization|Mongo-optimization]]
 - [[Battle.NET API Integration|Battle.NET-API-Integration]]
 - [[Production Architecture|Production-Architecture]]
 
