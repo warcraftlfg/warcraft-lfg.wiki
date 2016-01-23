@@ -1,4 +1,4 @@
-In order to use mongodb with a great number of documents, you need to create indexes. If you need more informations on mongodb indexes please visit the official documentation <https://docs.mongodb.org/manual/indexes/>.  
+WarcraftLFG stores a large amount of documents in MongoDB (a lot of people play WoW!). In order to improve performance, you'll need to [create indexes](https://docs.mongodb.org/manual/indexes/).
 
 ## Characters indexes 
 ```
