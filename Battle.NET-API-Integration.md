@@ -1,12 +1,8 @@
-##What
-
 This site uses the [Battle.NET API](http://dev.battle.net), and it will need to be configured for you to run it locally.
 
 A configured battle.net API will allow you to connect to their OAuth from the website when doing local development.
 
-##How
-
-###Battle.NET Setup
+## Battle.NET Setup
 
 1. Go to [dev.battle.net](http://dev.battle.net) and either log in or create a new account
 2. Once logged in, go to [my account](https://dev.battle.net/apps/mykeys)
@@ -17,7 +13,7 @@ A configured battle.net API will allow you to connect to their OAuth from the we
 6. For the callback URL, you will enter this value: `https://localhost:3000/auth/bnet/callback`
 This value comes from `config.default.json`, and is the default value for the callback URL
 
-###Warcraft LFG Setup
+## Warcraft LFG Setup
 
 Once you have a key, you can navigate to the [My API Keys page](https://dev.battle.net/apps/mykeys) on battle.net.
 
