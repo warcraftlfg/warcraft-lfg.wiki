@@ -19,10 +19,10 @@ openssl x509 -req -days 366 -in server.csr -signkey server.key -out server.crt
 Copy `server.key` & `server.crt` to `server/app/config/sslcert/`
 
 ## Create Configuration File
-A configuration file with suitable defaults is located at `server/app/config/config.default.json`. You'll want to copy that file as `config.development.json` and enter your unique information (battle.net API keys, warcraftlogs.com API keys, etc).
+A configuration file with suitable defaults is located at `server/app/config/config.default.json`. You'll want to copy that file as `config.json` and enter your unique information (battle.net API keys, warcraftlogs.com API keys, etc).
 
 ```
-cp server/app/config/config.default.json server/app/config/config.development.json
+cp server/app/config/config.default.json server/app/config/config.json
 ``` 
 
 ## Required Configuration Changes
