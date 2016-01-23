@@ -1,30 +1,52 @@
 ## Deploy 
-### Development 
-If you need to work on client files you will have to build all the file with the following command :  
-`grunt`  
-This command will watch client folder and on each change it will copy all file in www folder and complie Sass. 
-### Production 
-For production execute the following command :  
-`grunt prod`  
-This command will uglify, minified and create a version of all file before copy them in www folder.
+#### Development
+To build the client (browser) sources for development, run:
 
-## Launch 
-### Launch all processes
-For test purpose you can launch server.js and everything will be functionnal:    
-`node server/server.js -port 3000` (it will create developpement.log  log file).  
-If you can specify a log name file with NODE_ENV :  
-`NODE_ENV=mycustomconfig server/server.js -port 3000` (it will create mycustomconfig.log log file).
+```
+grunt
+```
 
-### Launch custom process 
-The server.js command can take param to launch only one process
-- -ws : WebServerProcess will start the webserver to display html page
-- -cu : CharacterUpdateProcess will update character document (Bnet / Warcraftlogs / Progress...) 
-- -gu : GuildUpdateProcess will update guild document (Bnet / Wowprogress ranking / progress...)
-- -ru : RealmUpdateProcess will update realm document with bnet informations 
-- -wp : WowProgressUpdateProcess will insert character & guild looking for guilds or members from wowprogress
-- -clean : CleanerProcess will remove old ads 
-- -au : AuctionUpdateProcess will check auction houses to find new people and put it to update
-- -adu : AdUpdateProcess will set to update current lfg guilds & characters
-- -gpu : GuildProgressUpdateProcess will compute progress and put it in guild document
+This command will watch the `client/` folder and on each change it will copy all files to the `www/` folder and compile any Sass files to CSS.
 
-Then go to : `https://localhost:3000/`
+#### Production
+To build the client sources for production, run:
+
+```
+grunt prod
+```
+
+This command will uglify and minify the sources in the `www/` folder for better performance.
+
+## Launch
+#### Launch all processes
+For test purpose you can launch `server.js` and everything will be functional:    
+
+```
+node server/server.js -port 3000
+```
+
+This will use `config.development.json` and create a `development.log` file. To use a different config and log file, override the `NODE_ENV` environment variable:
+
+```
+NODE_ENV=mycustomconfig server/server.js -port 3000
+```
+
+This would look for `config.mycustomconfig.json` and create `mycustomconfig.log`.
+
+#### Launch custom process
+
+The `server.js` command can take parameters to launch only one process:
+
+* `-ws` - Only start the web server process to serve the client.
+* `-cu` - Only start the character update process (pulls from battle.net and warcraftlogs.com, updates progress).
+* `-gu` - Only start the guild update process (pulls from battle.net and wowprogress.com, updates progress).
+* `-ru` - Only start the realm update process (pulls from battle.net).
+* `-wp` - Only start the wow progress updater (pulls character and guild profile/recruitment info).
+* `-clean` - Only start the cleaner process (removes old ads). 
+* `-au` - Only start the auction update process (scans for new players to update).
+* `-adu` - Only start the ad update process (updates current lfg guilds & characters).
+* `-gpu` - Only start the guild progress update process (computes guild progress).
+
+## Browse
+
+Once the server is running, go to: `https://localhost:3000/`
