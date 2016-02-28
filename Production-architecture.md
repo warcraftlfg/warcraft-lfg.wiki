@@ -41,4 +41,11 @@ NODE_ENV=guildprogressupdate forever start -w --watchDirectory=server -a -l /dev
 ```
 
 ## Crontab
-And I run non persistant process (AdUpdateProcess, CleanerProcess, RealmUpdateProcess) with crontab.
+And I run non persistant process (AdUpdateProcess, CleanerProcess, RealmUpdateProcess) with crontab.  
+```
+0 4 * * * NODE_ENV=cleaner node warcraft-lfg/server/server.js -clean
+0 4 * * * NODE_ENV=realmupdate node warcraft-lfg/server/server.js -ru
+0 4 * * * NODE_ENV=adupdate node warcraft-lfg/server/server.js -adu
+0 * * * * redis-cli DEL limit_bnet
+```
+The last line reset the bnet limit each hours 
