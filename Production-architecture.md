@@ -3,7 +3,7 @@ For production usage I use a lot of processes and a reverse proxy (ngnix) in fro
 
 ## Process Count : 
 - 8 WebserverProcess (one for each CPU)
-- 12 CharacterUpdateProcess (adding more may cause you to reach the BNET API request limit)
+- 40 CharacterUpdateProcess 
 - 1 GuildUpdateProcess 
 - 1 AuctionUpdateProcess
 - 1 WowProgressUpdateProcess
@@ -24,16 +24,7 @@ NODE_ENV=webserver8 forever start -w --watchDirectory=server -a -l /dev/null ser
 
 # Characters Update
 NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
+[... 38 ...]
 NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
 
 # Guild Update
