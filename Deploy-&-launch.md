@@ -22,13 +22,13 @@ This command will uglify and minify the sources in the `www/` folder for better 
 For test purpose you can launch `server.js` and everything will be functional:    
 
 ```
-node server/server.js -port 3000
+node server/server.js -p 3000
 ```
 
 This will create a `development.log` file. To use a different log file, override the `NODE_ENV` environment variable:
 
 ```
-NODE_ENV=mycustomconfig server/server.js -port 3000
+NODE_ENV=mycustomconfig server/server.js -p 3000
 ```
 
 This will create `mycustomconfig.log`.
@@ -40,12 +40,7 @@ The `server.js` command can take parameters to launch only one process:
 * `-ws` - Only start the web server process to serve the client.
 * `-cu` - Only start the character update process (pulls from battle.net and warcraftlogs.com, updates progress).
 * `-gu` - Only start the guild update process (pulls from battle.net and wowprogress.com, updates progress).
-* `-ru` - Only start the realm update process (pulls from battle.net).
 * `-wp` - Only start the wow progress updater (pulls character and guild profile/recruitment info).
-* `-clean` - Only start the cleaner process (removes old ads). 
-* `-au` - Only start the auction update process (scans for new players to update).
-* `-adu` - Only start the ad update process (updates current lfg guilds & characters).
-* `-gpu` - Only start the guild progress update process (computes guild progress).
 
 ## Browse
 
