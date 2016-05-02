@@ -1,3 +1,5 @@
+### API Documentation 
+[[Characters|#characters]]
 ###Characters
 ####URL
 /api/characters : get the characters  
