@@ -1,8 +1,8 @@
 ### API Documentation 
-[[Characters|REST-API-Documentation#characters]]
-###Characters
-####URL
-/api/characters : get the characters  
+[[/api/v1/characters|REST-API-Documentation#/api/v1/characters]]
+###/api/v1/characters
+#### Description
+Get the characters
 ####Query filters
 | Name | Parameters Structure | Description | Values  |   
 | ---| --- | ---  | --- |
