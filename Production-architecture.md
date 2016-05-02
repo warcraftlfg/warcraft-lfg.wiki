@@ -3,49 +3,41 @@ For production usage I use a lot of processes and a reverse proxy (ngnix) in fro
 
 ## Process Count : 
 - 8 WebserverProcess (one for each CPU)
-- 40 CharacterUpdateProcess 
-- 1 GuildUpdateProcess 
-- 1 AuctionUpdateProcess
+- 4 CharacterUpdateProcess 
+- 4 GuildUpdateProcess 
 - 1 WowProgressUpdateProcess
-- 1 GuildProgressUpdateProcess 
 
 ## Start script 
 I start all of this with : 
 ```
 # Webserver
-NODE_ENV=webserver forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
-NODE_ENV=webserver2 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
-NODE_ENV=webserver3 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
-NODE_ENV=webserver4 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
-NODE_ENV=webserver5 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
-NODE_ENV=webserver6 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
-NODE_ENV=webserver7 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
-NODE_ENV=webserver8 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws
+NODE_ENV=webserver forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3001
+NODE_ENV=webserver2 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3002
+NODE_ENV=webserver3 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3003
+NODE_ENV=webserver4 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3004
+NODE_ENV=webserver5 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3005
+NODE_ENV=webserver6 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3006
+NODE_ENV=webserver7 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3007
+NODE_ENV=webserver8 forever start -w --watchDirectory=server -a -l /dev/null server/server.js -ws -p 3008
 
 # Characters Update
 NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
-[... 38 ...]
+NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
+NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
 NODE_ENV=characterupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -cu
 
 # Guild Update
 NODE_ENV=guildupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -gu
+NODE_ENV=guildupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -gu
+NODE_ENV=guildupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -gu
+NODE_ENV=guildupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -gu
 
 # Wowprogress Update
 NODE_ENV=wowprogressupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -wp
-
-# Auction Update
-NODE_ENV=auctionupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -au
-
-# Guild Progress Update
-NODE_ENV=guildprogressupdate forever start -w --watchDirectory=server -a -l /dev/null server/server.js -gpu
 ```
 
 ## Crontab
-And I run non persistant process (AdUpdateProcess, CleanerProcess, RealmUpdateProcess) with crontab.  
+And I run the cron every day @5am
 ```
-0 4 * * * NODE_ENV=cleaner node warcraft-lfg/server/server.js -clean
-0 4 * * * NODE_ENV=realmupdate node warcraft-lfg/server/server.js -ru
-0 4 * * * NODE_ENV=adupdate node warcraft-lfg/server/server.js -adu
-0 * * * * redis-cli DEL limit_bnet
+0 5 * * * NODE_ENV=cron node warcraft-lfg/server/server.js -cron
 ```
-The last line reset the bnet limit each hours 
