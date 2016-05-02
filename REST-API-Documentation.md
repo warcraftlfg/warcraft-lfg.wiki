@@ -1,5 +1,5 @@
 ### API Documentation 
-[[Characters|#characters]]
+[[Characters|REST-API-Documentation#characters]]
 ###Characters
 ####URL
 /api/characters : get the characters  
