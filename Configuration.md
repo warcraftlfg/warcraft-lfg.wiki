@@ -33,7 +33,8 @@ See the dedicated wiki page [[Battle.NET-API-Integration]]
 * `bnet.clientID` - The bnet client ID.
 * `bnet.clientSecret` - The bnet client secret.
 * `bnet.callbackURL` - The bnet callback URL.
-* `bnet.limit` - le max request allow each hour
+* `bnet.limit` - The maximum number of requests allowed each hour.
+* `bnet.region` - The region to authenticate against (`eu`, `us`, etc.)
 
 #### `warcraftLogs`
 * `api_key` - You will need to set up a WarcraftLogs API key, which can be done from their [Settings page](https://www.warcraftlogs.com/accounts/changeuser) near the bottom.
